@@ -18,7 +18,7 @@ Sprachumschalter **DE · EN** in der Navigation. Deutsch bleibt die Startseite; 
 1. Public Repo auf GitHub (Org):
 
 ```bash
-cd /Users/thomas/dev/simpletd-site
+cd <Ordner dieses Repos>
 gh auth login   # falls nötig
 # Repo liegt unter Thomas-Menzl-Softwareentwicklung/simpletd-site
 gh api repos/Thomas-Menzl-Softwareentwicklung/simpletd-site/pages -X POST -f build_type=legacy -f source[branch]=main -f source[path]=/
@@ -29,7 +29,7 @@ Erwartete Base-URL: `https://thomas-menzl-softwareentwicklung.github.io/simpletd
 2. Optional als Submodule im Game-Repo:
 
 ```bash
-cd /Users/thomas/dev/SimpleTD
+cd <Ordner des Game-Repos>
 git submodule add https://github.com/Thomas-Menzl-Softwareentwicklung/simpletd-site.git website
 git commit -m "Add public legal site as submodule."
 ```
